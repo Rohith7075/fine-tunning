@@ -1,0 +1,6 @@
+{
+  "name": "athleteiq-workspace",
+  "private": true,
+  "description": "AthleteIQ — AI-powered sponsor matching engine",
+  "workspaces": ["athleteiq"]
+}
